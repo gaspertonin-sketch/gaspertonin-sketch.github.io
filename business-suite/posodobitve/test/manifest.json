@@ -1,0 +1,26 @@
+{
+  "oblika": "business-suite-posodobitev",
+  "v": 1,
+  "kljuc": "ae9a35a5d3d25629",
+  "manifest": {
+    "verzija": "2.0.0-test.20261217+862796e",
+    "kanal": "test",
+    "artefakti": [
+      {
+        "ime": "business-suite-2.0.0-test.20261217_862796e.zip",
+        "sha256": "9f0cd69dc1caa07d927543dee3a78e0e80ae63c7115b5f98cd908c65fa3e469b",
+        "velikost": 65017370,
+        "url": "https://gaspertonin-sketch.github.io/business-suite/posodobitve/test/business-suite-2.0.0-test.20261217_862796e.zip"
+      }
+    ],
+    "minVerzija": "1.0.0-0",
+    "datum": "2026-12-17T17:09:09.601Z",
+    "veljaDo": "2027-03-17T18:09:09.601Z",
+    "skupine": [
+      "vsi"
+    ],
+    "odstotek": 100,
+    "zaustavljeno": false
+  },
+  "podpis": "hvPyfmxYj1luoUUtKINu9vvDicLs6J5g9rQrfyFjgmEVoB/fWGv5CDj5DnO1Uq9THBsMvRT6MeioOykC8sV3Ag=="
+}
