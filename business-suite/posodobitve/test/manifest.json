@@ -3,24 +3,24 @@
   "v": 1,
   "kljuc": "ae9a35a5d3d25629",
   "manifest": {
-    "verzija": "2.0.0-test.20261218.204+07c87c3",
+    "verzija": "2.0.0-test.20261218.208+f312cd8",
     "kanal": "test",
     "artefakti": [
       {
-        "ime": "business-suite-2.0.0-test.20261218.204_07c87c3.zip",
-        "sha256": "91fcaa563a46c14dcd9e8e49c711492876660cb1292f60c76ee2b4a46535b660",
-        "velikost": 65038405,
-        "url": "https://gaspertonin-sketch.github.io/business-suite/posodobitve/test/business-suite-2.0.0-test.20261218.204_07c87c3.zip"
+        "ime": "business-suite-2.0.0-test.20261218.208_f312cd8.zip",
+        "sha256": "7efbb3fe93d520074e2d95bfc891c0981d76700a208e7ce8efde11b6a33f3697",
+        "velikost": 64240473,
+        "url": "https://gaspertonin-sketch.github.io/business-suite/posodobitve/test/business-suite-2.0.0-test.20261218.208_f312cd8.zip"
       }
     ],
     "minVerzija": "1.0.0",
-    "datum": "2026-12-17T18:24:47.295Z",
-    "veljaDo": "2027-03-17T19:24:47.295Z",
+    "datum": "2026-12-17T21:09:57.627Z",
+    "veljaDo": "2027-03-17T21:09:57.627Z",
     "skupine": [
       "vsi"
     ],
     "odstotek": 100,
     "zaustavljeno": false
   },
-  "podpis": "Mn8ggzlS3u2h+sb8vxiPMdLeTLeuk+jyeL1xw9Wj8OlJ8KJrsdc+x3XYf3TliRUmVc+k/RfClGxdoLtp4RsDDA=="
+  "podpis": "VXK6TQhlInLNT3OjQIBIYd8NGnNxbIdY/FXV0XiRiN6ciAx8pCYFZJIkvh+QjcN42cjImlqkGWeYw3zZcyVpBA=="
 }
